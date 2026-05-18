@@ -56,4 +56,4 @@ El repositorio incluye implementaciones completas de extremo a extremo para ento
 *   Python 3.10 o superior
 *   Cuenta y API Keys de los proveedores correspondientes (OpenAI, Anthropic, Google, Tavily).
 
-#hatch13 #PoetryInCode
+#hatch13 #PoetryInCode.
